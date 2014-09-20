@@ -1,1 +1,1 @@
-(still empty)
+[wpaa_view_restricted_post](Action wpaa_view_restricted_post)
