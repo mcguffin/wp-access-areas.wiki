@@ -8,4 +8,4 @@ Fired each time an access area is given to a user.
 - `$user` WP_User object
 - `$wpaa_capability` Granted Capability
 
-see [Notifing Users on Access Change](https://github.com/mcguffin/wp-access-areas/wiki/Notifing-Users-on-Access-Change) for an example.
+See [Notifing Users on Access Change](https://github.com/mcguffin/wp-access-areas/wiki/Notifing-Users-on-Access-Change) for an example.
