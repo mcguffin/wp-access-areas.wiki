@@ -1,13 +1,12 @@
-## wpaa_revoke_{$wpaa_capability} ##
-
-### Description ###
+## Description
+Action `wpaa_revoke_{$wpaa_capability}`
 
 Fired each time the access area `$wpaa_capability` is taken from a user.
 
-#### Arguments ####
+## Arguments
 - `$user` WP_User object
 
-#### Example ####
+## Example
 ```
 function my_revoke_foobar_cap( $user ) {
 	// do something
