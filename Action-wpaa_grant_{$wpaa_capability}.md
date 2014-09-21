@@ -1,13 +1,12 @@
-## wpaa_grant_{$wpaa_capability} ##
-
-### Description ###
+## Description
+Action `wpaa_grant_{$wpaa_capability}`
 
 Fired each time the access area `$wpaa_capability` is given to a user.
 
-#### Arguments ####
+## Arguments
 - `$user` WP_User object
 
-#### Example ####
+## Example
 ```
 function my_grant_foobar_cap( $user ) {
 	// do something
