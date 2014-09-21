@@ -11,8 +11,8 @@
 
 # Filters
 
-- [wpaa_restricted_post_redirect](https://github.com/mcguffin/wp-access-areas/wiki/Filter-wpaa_restricted_post_redirect)
-- [wpaa_update_access_area_data](https://github.com/mcguffin/wp-access-areas/wiki/Filter-wpaa_update_access_area_data-(todo))
+- [wpaa_restricted_post_redirect](Filter wpaa_restricted_post_redirect)
+- [wpaa_update_access_area_data](Filter wpaa_update_access_area_data)
 
 # Functions
 - ...
