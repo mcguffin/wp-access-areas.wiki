@@ -8,3 +8,11 @@
 - [wpaa_grant_{$wpaa_capability}](Action wpaa_grant_{$wpaa_capability})
 - [wpaa_revoke_access](Action wpaa_revoke_access)
 - [wpaa_revoke_{$wpaa_capability}](Action wpaa_revoke_{$wpaa_capability})
+
+# Filters
+
+- [wpaa_restricted_post_redirect](https://github.com/mcguffin/wp-access-areas/wiki/Filter-wpaa_restricted_post_redirect)
+- [wpaa_update_access_area_data](https://github.com/mcguffin/wp-access-areas/wiki/Filter-wpaa_update_access_area_data-(todo))
+
+# Functions
+- ...
