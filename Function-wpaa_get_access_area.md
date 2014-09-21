@@ -1,0 +1,1 @@
+`wpaa_get_access_area( $identifier )`
