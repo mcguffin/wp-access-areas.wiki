@@ -1,6 +1,6 @@
-# wpaa_update_access_area_data
-
 ## Description
+Filter `wpaa_update_access_area_data`
+
 Alter the update data before an Access Area gets updated.
 
 ## Arguments
