@@ -17,7 +17,7 @@ Fired each time after an access area has been changed.
   ```
 
 
-#### Example ####
+## Example
 ```
 
 function my_update_access_area( $access_area_id , $update_data ) {
