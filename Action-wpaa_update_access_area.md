@@ -1,10 +1,9 @@
-## wpaa_update_access_area ##
-
-### Description ###
+## Description
+Action `wpaa_update_access_area`
 
 Fired each time after an access area has been changed. 
 
-#### Arguments: ####
+## Arguments
 
 - `$access_area_id` Numeric database row ID of the updated Access Area
 
