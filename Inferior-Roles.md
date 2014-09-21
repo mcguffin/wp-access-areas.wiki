@@ -26,15 +26,13 @@ One way would to assign user permissions would be to create three access areas â
 
 A more straight forward way to achieve your goal would be to use the WordPress role system. Create a role for any of your membership levels and assign appropriate custom capabilities to each role. Might look like this:
 
-
 | Role / capability | read | free_membership  |  pro_membership | premium_membership |
 |-------------------|------|------------------|-----------------|--------------------|
 | Free Member       | yes  |       yes        |                 |                    |
 | Pro Member        | yes  |       yes        |      yes        |                    |
 | Premium Member    | yes  |       yes        |      yes        |        yes         |
 
-
-In PHP this could look very much like this (run this code only once):
+This PHP code can do the job for you (run it only once):
 ```
 $role_id = 'free-member';
 $role_name = 'Free Member';
