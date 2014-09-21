@@ -1,6 +1,6 @@
-# wpaa_restricted_post_redirect
-
 ## Description
+Filter `wpaa_restricted_post_redirect`
+
 Alternative redirect for access restricted posts. 
 Through returning something that will evaluate to `false` you can switch off the access restrictions.
 
