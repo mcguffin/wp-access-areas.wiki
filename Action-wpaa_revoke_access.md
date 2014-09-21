@@ -1,10 +1,9 @@
-## wpaa_revoke_access ##
-
-### Description ###
+## Description
+Action `wpaa_revoke_access`
 
 Fired each time an access area is taken from to a user.
 
-#### Arguments: ####
+## Arguments:
 - `$user` WP_User object
 - `$wpaa_capability` Granted Capability
 
