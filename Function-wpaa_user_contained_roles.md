@@ -12,13 +12,12 @@ Array containing the role and all inferior roles.
 
 ## Examples
 ```
-// current user is an editor
+// Assumption: current user is an editor
 wpaa_user_contained_roles();
 // will return array('subscriber','contributor','author','editor')
 ```
 
 ```
-// current user is an editor
 wpaa_user_contained_roles( 'editor' );
 // will return array('subscriber','contributor','author','editor')
 ```
