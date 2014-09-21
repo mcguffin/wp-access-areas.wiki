@@ -4,7 +4,7 @@
 Get all capabilities of the roles specified by `$user_roles`.
 Without arguments the function will return all capabilities the current user has.
 
-You can pass the return value 
+The return value is the second argument passed to [`wpaa_user_can_role()`](Function wpaa_user_can_role).
 
 ## Arguments
 - `$user_roles` null or a WordPress role name or an array of role names.
