@@ -6,5 +6,5 @@ Welcome to the wp-access-areas wiki!
 - [Functions](Functions) 
 
 ## Tutorials and Discussions
-- [Notifing Users on Access Change](Notifing Users on Access Change)
 - [Inferior Roles](Inferior Roles)
+- [Notifing Users on Access Change](Notifing Users on Access Change)
