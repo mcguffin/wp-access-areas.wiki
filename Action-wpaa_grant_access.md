@@ -1,10 +1,9 @@
-## wpaa_grant_access ##
-
-### Description ###
+## Description
+Action `wpaa_grant_access`
 
 Fired each time an access area is given to a user.
 
-#### Arguments: ####
+## Arguments:
 - `$user` WP_User object
 - `$wpaa_capability` Granted Capability
 
