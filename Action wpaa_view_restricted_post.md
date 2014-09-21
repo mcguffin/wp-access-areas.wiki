@@ -1,6 +1,5 @@
-## wpaa_view_restricted_post ##
-
-### Description ###
+## Description
+Action `wpaa_view_restricted_post`
 
 Fired when a user tries to view a post he has no access to.
 
@@ -8,11 +7,11 @@ Through the Plugin UI you can specify whether a user gets redirected to a fallba
 
 If you just want to alter the redirect URL the [filer wpaa_restricted_post_redirect](Filter wpaa_restricted_post_redirect) should be your first choice.
 
-#### Arguments: ####
+## Arguments 
 - `$forbidden_post_id` ID of the restricted post.
 - `$forbidden_post` WP_Post object
 
-#### Example ####
+## Example
 ```
 // will mock the locked-out user by printing out the restricted post content
 function my_deny( $forbidden_post_id , $forbidden_post ) {
