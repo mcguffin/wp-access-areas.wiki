@@ -21,8 +21,8 @@ Please note, that a user that has no access to let's say `undisclosed_1_foobar` 
 }
 ```
 
-/* Put a note before every post commentable only by Access Area FooBar */
 ```
+/* Put a note before every post commentable only by Access Area FooBar */
 .wpaa-comment-undisclosed_1_foobar:before {
     content:'Commenting only for FooBars.';
 }
