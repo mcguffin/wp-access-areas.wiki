@@ -22,7 +22,7 @@ wpaa_user_can('administrator'); // false
 
 Lets assume your site offers a free membership, a pro account and a premium account. The freebies might choose out of some hundred artikels, the pros go with a few thousands, and the premium clients get everything.
 
-One way would to assign user permissions would be to create three access areas ‘Free', ‘Pro' and ‘Premium'. Your premium users would get all of them, Pros would get ‘Free' and ‘Pro' and the freebirds would just have the ‘Free' one checked. Anyway this would mean that you respectively would have check three checkboxes in every user account, plus a good chance to make a mistake e.g. by forgetting to give ‘Pro' Access to a premium Account. The result: rage, tears & support request. Not good.
+One way to assign user permissions would be to create three access areas ‘Free', ‘Pro' and ‘Premium'. Your premium users would get all of them, Pros would get ‘Free' and ‘Pro' and the freebirds would just have the ‘Free' one checked. Anyway this would mean that you respectively would have check three checkboxes in every user account, plus a good chance to make a mistake e.g. by forgetting to give ‘Pro' Access to a premium Account. The result: rage, tears & support request. Not good.
 
 A more straight forward way to achieve your goal would be to use the WordPress role system. Create a role for any of your membership levels and assign appropriate custom capabilities to each role. Might look like this:
 
